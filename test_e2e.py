@@ -1,22 +1,25 @@
 """
-test_e2e.py — End-to-end test for Concurrent Gemma using real Ollama.
-Tests the full flow: planning + concurrent streaming agents + live updates.
+test_e2e.py — Manual end-to-end script for Concurrent Gemma.
+
+Not a unit test and not run in CI. It calls a local Ollama server and a
+pulled model (gemma2:27b). Parallelism is whatever that server was started
+with (OLLAMA_NUM_PARALLEL). Setting the variable in this process does not
+change a server that is already running.
+
+Usage:
+    python test_e2e.py
 """
 
-import os
 import time
-
-# Set parallelism for better concurrent performance
-os.environ.setdefault("OLLAMA_NUM_PARALLEL", "4")
 
 from app import execute_concurrent
 
 def main():
-    print("=== End-to-End Test with qwen2.5:14b ===")
-    print(f"OLLAMA_NUM_PARALLEL={os.environ.get('OLLAMA_NUM_PARALLEL')}")
+    print("=== Manual end-to-end run with gemma2:27b ===")
+    print("Parallelism follows the already-running ollama serve process.")
     print()
 
-    scenario = "svg"
+    scenario = "fractals"
     topic = "A small friendly robot exploring a sunny garden"
     n_agents = 3
     ctx = 8192

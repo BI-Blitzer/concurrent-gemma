@@ -1,0 +1,19 @@
+Concurrent Gemma — Local RTX Edition
+Copyright (c) 2026 BI-Blitzer
+
+This project is a Windows-first Gradio + Ollama adaptation of the
+"Concurrent Gemma" multi-agent demo from the Google Gemma Cookbook:
+
+  https://github.com/google-gemma/cookbook/tree/main/apps/concurrent
+
+The original Google Gemma Cookbook is licensed under the Apache License,
+Version 2.0. Scenario definitions, planning prompts, and the rendering
+approach in this repository are derived from that work. Those portions
+remain under the Apache License 2.0.
+
+You may obtain a copy of the License at
+
+  http://www.apache.org/licenses/LICENSE-2.0
+
+This repository's original application code (Gradio UI, Ollama client,
+and Windows launcher) is licensed under the MIT License. See LICENSE.

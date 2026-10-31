@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 [Your Name / GitHub Username]
+Copyright (c) 2026 BI-Blitzer
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,21 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-## Fork Lineage & Attribution
-
-This project is a Windows-first, Gradio + Ollama adaptation of the original
-"Concurrent Gemma" multi-agent demo from the Google Gemma Cookbook:
-
-Original source:
-https://github.com/google-gemma/cookbook/tree/main/apps/concurrent
-
-The core scenario definitions, orchestration logic, planning prompts, and
-rendering approach are derived from the original work.
-
-The original Google Gemma Cookbook is licensed under the Apache License 2.0.
-This derivative work is provided under the MIT License above for convenience
-of distribution. Please respect the original attribution when using or
-redistributing.

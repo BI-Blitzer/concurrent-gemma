@@ -78,13 +78,13 @@ The dashboard will open automatically in your browser at `http://127.0.0.1:7860`
 3. Adjust **Concurrent Agents**, Context, Temp, Top P
 4. Click **▶ RUN CONCURRENT AGENTS**
 5. Watch **live partial text** streaming in real time in the Live Feed
-6. When finished, enjoy the beautiful final **Tailwind gallery**
+6. When finished, the final gallery fills the right-hand pane
 
 ## Features
 
 - **Gradio web dashboard** — single localhost app (no Terminal grid hell on Windows)
 - **Full live partial text** — every agent streams its output as it generates
-- **Tailwind-powered cards** — consistent modern dark aesthetic (NVIDIA/Windows vibe)
+- **Matrix-styled cards** — black background, green monospace text, one card per agent
 - **Five ready scenarios**:
   - SVG / Fractal Art Gallery
   - Translation Grid
@@ -92,9 +92,11 @@ The dashboard will open automatically in your browser at `http://127.0.0.1:7860`
   - ASCII Art Gallery
   - Multiple Explanations
 - Easy to extend with new scenarios
-- Hardware-aware defaults (toggleable)
+- Opens at **3 agents** and **8192** context; agents, context, temperature, and top-p are adjustable
 
 ## Controls & Hardware Sizing
+
+The sliders open at 3 concurrent agents and 8192 context. The table is what works well on a 16 GB card.
 
 | Setting          | Recommended (16 GB VRAM) | Range          | Notes |
 |------------------|--------------------------|----------------|-------|
@@ -111,8 +113,8 @@ This is a faithful but adapted port:
 
 - **Planning** — one LLM call decomposes the topic into per-agent instructions (exactly like the original)
 - **Concurrent specialists** — run via `ThreadPoolExecutor` + true streaming callbacks
-- **Live UI** — frequent generator yields update Tailwind HTML cards in real time
-- **Final output** — reuses the original `build_page` Tailwind gallery logic
+- **Live UI** — frequent generator yields update Matrix-styled HTML cards in real time
+- **Final output** — `build_page` assembles the gallery. Some final cards still use Tailwind utility classes, loaded from the CDN script in `app.py`
 
 Communication that used to happen via `.agent_comms/` JSON files is now pure in-memory for the single-process Gradio app.
 
@@ -175,16 +177,13 @@ Use the Apply button or restart the serve after setting the variable.
 - Gradio web UI with live streaming cards
 - Local Ollama backend (optimized for Windows + RTX)
 - `run.bat` launcher with smart Ollama management
-- Matrix/dark theme + Tailwind cards
+- Matrix theme (black background, green monospace text)
 - Robust port handling and parallelism controls
-
-I will credit the original publicly when sharing on X / LinkedIn.
-
-This project is MIT licensed (see LICENSE). The original Google Gemma Cookbook content remains under its original license.
 
 ## License
 
-MIT License — see the [LICENSE](LICENSE) file for details.
+- Original application code in this repo (Gradio UI, Ollama client, Windows launcher) is MIT. See [LICENSE](LICENSE).
+- Scenario definitions, planning prompts, and the gallery approach are derived from the Google Gemma Cookbook (`apps/concurrent`), which is Apache-2.0. See [NOTICE](NOTICE).
 
 ---
 

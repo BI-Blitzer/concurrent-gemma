@@ -6,9 +6,9 @@ multiple Gemma agents concurrently using Ollama.
 
 Key goals:
 - Full live partial text streaming per agent
-- Tailwind cards (matching the spirit of the original Google demo)
-- Defaults tuned for 16 GB VRAM (4 agents @ 16k context)
-- Dark modern aesthetic with subtle NVIDIA-inspired accents
+- Matrix-styled cards (black background, green monospace text)
+- Opens at 3 agents and 8192 context, sized for a 16 GB VRAM card
+- Dark monospace aesthetic
 """
 
 import time
